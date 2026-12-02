@@ -1,1 +1,13 @@
-﻿{"name":"Nox Notes","short_name":"Nox Notes","description":"Your private, offline-first notebook","start_url":"./index.html","display":"standalone","background_color":"#10110f","theme_color":"#10110f","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{
+  "name": "Nox Notes",
+  "short_name": "Nox Notes",
+  "description": "A private, offline-first home for your notes, plans, and ideas.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#171622",
+  "theme_color": "#171622",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
